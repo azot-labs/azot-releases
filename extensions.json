@@ -1,9 +1,5 @@
 [
-  "gitlab:Perfect_03/azot-extension-domashniy",
-  "gitlab:Perfect_03/azot-extension-fmedia",
-  "gitlab:Perfect_03/azot-extension-birgetv",
-  "gitlab:Perfect_03/azot-extension-almatv",
-  "gitlab:Perfect_03/azot-extension-qfilm",
+  "gitlab:Perfect03/azot-extension-go3",
   "github:Perfect03/azot-extension-unicoplay",
   "github:Perfect03/azot-extension-smotreshka",
   "github:Perfect03/azot-extension-otv.kg",
@@ -11,5 +7,11 @@
   "github:Perfect03/azot-extension-galamtv",
   "github:Perfect03/azot-extension-qino",
   "github:Perfect03/azot-extension-kazakhtelecom",
+  "gitlab:Perfect_03/azot-extension-domashniy",
+  "gitlab:Perfect_03/azot-extension-fmedia",
+  "gitlab:Perfect_03/azot-extension-birgetv",
+  "gitlab:Perfect_03/azot-extension-almatv",
+  "gitlab:Perfect_03/azot-extension-qfilm",
+  "gitlab:torislav/kinopub",
   "github:torislav/flex"
 ]
